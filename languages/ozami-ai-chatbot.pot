@@ -1,0 +1,2016 @@
+# Copyright (C) 2026 Ozami Technologies
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ozami AI Chatbot 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ozami-ai-chatbot\n"
+"POT-Creation-Date: 2026-12-03 04:15+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: ozami-ai-chatbot\n"
+
+#: includes/admin/trait-ozami-ai-admin-ajax.php:100
+msgid "WordPress couldn’t send the email. Install an SMTP plugin such as WP Mail SMTP and try again."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-ajax.php:113
+msgid "What does this website offer?"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-ajax.php:135
+msgid "No AI provider is connected in WordPress yet."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-ajax.php:136
+msgid "Connect to WordPress AI"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-ajax.php:138
+msgid "No API key saved."
+msgstr ""
+
+#. translators: %s: AI service name
+#: includes/admin/trait-ozami-ai-admin-ajax.php:140
+msgid "Connect to %s"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-ajax.php:151 includes/admin/trait-ozami-ai-admin-ajax.php:163
+msgid "Search your content"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-ajax.php:160
+msgid "keyword search"
+msgstr ""
+
+#. translators: 1: number of sections, 2: search mode, 3: page titles
+#: includes/admin/trait-ozami-ai-admin-ajax.php:162
+msgid "%1$d matching sections found with %2$s: %3$s"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-ajax.php:165
+msgid "Nothing on your site matched this question, so a visitor would see the contact form. Try one your pages can answer."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-ajax.php:175 includes/admin/trait-ozami-ai-admin-ajax.php:179
+msgid "Write the answer"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-ajax.php:179
+msgid "The AI read the matching sections, but they don’t answer this question, so a visitor would see the contact form."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-ajax.php:26 includes/admin/trait-ozami-ai-admin-ajax.php:41 includes/admin/trait-ozami-ai-admin-ajax.php:80 includes/admin/trait-ozami-ai-admin-ajax.php:92 includes/admin/trait-ozami-ai-admin-ajax.php:110 includes/admin/trait-ozami-ai-admin-requests.php:25 includes/admin/trait-ozami-ai-admin-requests.php:68 includes/class-ozami-ai-admin.php:405 includes/class-ozami-ai-admin.php:484 includes/class-ozami-ai-admin.php:725 includes/class-ozami-ai-insights.php:410 includes/class-ozami-ai-insights.php:442 includes/class-ozami-ai-rest.php:228 includes/class-ozami-ai-rest.php:335 includes/class-ozami-ai-rest.php:351 includes/class-ozami-ai-rest.php:365 includes/class-ozami-ai-wizard.php:156 includes/class-ozami-ai-wizard.php:202 includes/class-ozami-ai-wizard.php:229
+msgid "Not allowed."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-ajax.php:30
+msgid "No published content found. Tick a content type and save first."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-ajax.php:95
+msgid "Test email"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-ajax.php:95
+msgid "If you can read this, chatbot support emails will reach you."
+msgstr ""
+
+#. translators: %s: email address
+#: includes/admin/trait-ozami-ai-admin-ajax.php:98
+msgid "Test email sent to %s. Check the inbox (and spam folder)."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-privacy.php:28 includes/admin/trait-ozami-ai-admin-privacy.php:87
+msgid "Ozami AI Chatbot support requests"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-privacy.php:47
+msgid "Chatbot support requests"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-privacy.php:51 includes/admin/trait-ozami-ai-admin-requests.php:209 includes/class-ozami-ai-leads-table.php:60
+msgid "Date"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-privacy.php:55 includes/class-ozami-ai-leads-table.php:55 includes/class-ozami-ai-rest.php:427
+msgid "Name"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-privacy.php:59 includes/admin/trait-ozami-ai-admin-requests.php:213 includes/class-ozami-ai-rest.php:429
+msgid "Phone"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-privacy.php:63 includes/admin/trait-ozami-ai-admin-requests.php:169 includes/class-ozami-ai-leads-table.php:57 includes/class-ozami-ai-rest.php:431
+msgid "Requirement"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-privacy.php:67 includes/admin/trait-ozami-ai-admin-requests.php:177 includes/class-ozami-ai-rest.php:432
+msgid "Chat transcript"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:106
+msgid "You are here"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:107
+msgid "Get Pro"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:36
+msgid "Included in the free plugin"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:37
+msgid "Answers from your own website content"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:38
+msgid "Claude, ChatGPT or Gemini"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:39
+msgid "Contact form and support emails"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:40
+msgid "Your own answers and suggested questions"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:41
+msgid "Questions page, thumbs up/down and weekly summary"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:42
+msgid "Extra tools in Pro"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:43
+msgid "Learn from PDF, Word, text, CSV and HTML files"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:44
+msgid "Analytics dashboard with trends and busiest hours"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:45
+msgid "Full chat history with search and CSV export"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:46
+msgid "Slack and Microsoft Teams alerts"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:47
+msgid "Your own chat logo"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:48
+msgid "Support request status and private notes"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:49
+msgid "Extra people emailed about requests and problems"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:50
+msgid "Greeting message above the chat bubble"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:51
+msgid "Show the chat only on chosen pages, roles or devices"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:52
+msgid "Updates from your Ozami account"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:58
+msgid "Included"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:62
+msgid "Not included"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:68 includes/class-ozami-ai-admin.php:72 includes/class-ozami-ai-admin.php:549 includes/helpers.php:203
+msgid "Pro"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:72
+msgid "Free or Pro"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:76
+msgid "You’re running Ozami AI Chatbot Pro. Thanks for your support!"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:77
+msgid "This plugin is free. Pro is a separate add-on that adds more tools."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:84
+msgid "Feature"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-pro.php:85
+msgid "Free"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:107 includes/admin/trait-ozami-ai-admin-requests.php:150 includes/class-ozami-ai-admin.php:69 includes/class-ozami-ai-admin.php:547
+msgid "Support Requests"
+msgstr ""
+
+#. translators: %s: number of support requests
+#: includes/admin/trait-ozami-ai-admin-requests.php:109
+msgid "%s request"
+msgid_plural "%s requests"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of deleted requests
+#: includes/admin/trait-ozami-ai-admin-requests.php:118
+msgid "%d request deleted."
+msgid_plural "%d requests deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:123
+msgid "Visitors the chatbot couldn’t help. Each request is also emailed to your support addresses."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:131
+msgid "Search requests"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:155
+msgid "Request not found"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:160 includes/class-ozami-ai-insights.php:647 includes/class-ozami-ai-leads-table.php:90 includes/class-ozami-ai-leads-table.php:199
+msgid "Delete"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:161
+msgid "Reply by email"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:185
+msgid "No chat messages were sent before the request."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:192
+msgid "Visitor"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:192
+msgid "Bot"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:205
+msgid "Details"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:211 includes/class-ozami-ai-leads-table.php:56 includes/class-ozami-ai-rest.php:428
+msgid "Email"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:215 includes/class-ozami-ai-leads-table.php:58 includes/class-ozami-ai-rest.php:430
+msgid "Page"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:217
+msgid "Emailed to support"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:220 includes/class-ozami-ai-frontend.php:68 includes/class-ozami-ai-leads-table.php:226
+msgid "Yes"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:222 includes/class-ozami-ai-leads-table.php:227
+msgid "Failed"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:223
+msgid "Check your site email settings."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-requests.php:57
+msgid "Requests per page"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:108
+msgid "What the chatbot has learned from your site. Pages you publish or edit later update automatically."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:114
+msgid "Build knowledge base"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:115
+msgid "Test chatbot"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:116
+msgid "Send test email"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:120
+msgid "Ask a question a visitor might ask. Each step is timed, so you can see where it goes wrong."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:122 includes/admin/trait-ozami-ai-admin-settings.php:382 includes/admin/trait-ozami-ai-admin-settings.php:385
+msgid "e.g. How much does it cost?"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:123
+msgid "Run test"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:128
+msgid "\"Build knowledge base\" becomes available after you save an API key for your AI provider below."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:149
+msgid "Pick the AI that writes the answers. You only need a key for that one."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:151
+msgid "Keys are stored encrypted and never appear in the page source."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:159
+msgid "Where is your AI key kept?"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:160
+msgid "Let WordPress handle the key, or save one just for this plugin."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:164 includes/class-ozami-ai-wizard.php:274
+msgid "WordPress AI settings (recommended)"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:165
+msgid "A key saved in this plugin (choose a provider below)"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:171
+msgid "WordPress has an AI provider connected. The chatbot will use it, so you don't need a key here."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:173
+msgid "That provider isn't connected in WordPress. Connect it under Settings → Connectors, or choose Automatic."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:175
+msgid "No AI provider is connected in WordPress yet. Connect one under Settings → Connectors, or choose the second option and add a key here. You can save these settings first."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:176
+msgid "Open Connectors"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:183
+msgid "Preferred AI provider"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:189
+msgid "Only matters if you have connected more than one provider in WordPress."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:197
+msgid "WordPress already has an AI provider connected. Choose \"WordPress AI settings\" above to use it without adding a key here. A key saved in WordPress isn't shared with this plugin."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:201 includes/admin/trait-ozami-ai-admin-settings.php:205 includes/class-ozami-ai-wizard.php:290
+msgid "AI provider"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:202
+msgid "Use whichever provider you already have an account with. You can switch later."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:214 includes/class-ozami-ai-admin.php:473 includes/class-ozami-ai-wizard.php:313 includes/class-ozami-ai-wizard.php:345
+msgid "Key saved"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:226
+msgid "Claude API key"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:226 includes/admin/trait-ozami-ai-admin-settings.php:250 includes/admin/trait-ozami-ai-admin-settings.php:274 includes/class-ozami-ai-wizard.php:270
+msgid "Required"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:227
+msgid "Writes the answers. API usage is billed by Anthropic."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:231
+msgid "Don't have a key? Create a free Anthropic account and get your API key"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:236
+msgid "Claude model"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:237
+msgid "Haiku is recommended for support chat: fast and low-cost."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:241
+msgid "Choose \"Custom model ID\" to use a newer model."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:250
+msgid "OpenAI API key"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:251
+msgid "Writes the answers and powers smart search with the same key. API usage is billed by OpenAI."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:255
+msgid "Don't have a key? Create an OpenAI account and get your API key"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:260
+msgid "ChatGPT model"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:261
+msgid "Luna is recommended for support chat: fast and low-cost."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:265 includes/admin/trait-ozami-ai-admin-settings.php:289
+msgid "Smart search is included: no extra key needed."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:274
+msgid "Gemini API key"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:275
+msgid "Writes the answers and powers smart search with the same key. API usage is billed by Google."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:279 includes/class-ozami-ai-wizard.php:256
+msgid "Don't have a key? Get a Gemini API key in Google AI Studio"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:284
+msgid "Gemini model"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:285
+msgid "Flash-Lite is recommended for support chat: fast and low-cost."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:295
+msgid "WordPress AI can't search by meaning. Add a Voyage AI key below if you want that. Otherwise the chatbot uses keyword search."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:298 includes/class-ozami-ai-wizard.php:339
+msgid "Voyage AI API key"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:298 includes/class-ozami-ai-wizard.php:331
+msgid "Optional"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:299
+msgid "Optional smart search for Claude and WordPress AI (ChatGPT and Gemini already include it). Finds pages by meaning, not just matching words. Voyage AI is a separate service and may need a payment method. Without a key, keyword search is used."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:303 includes/class-ozami-ai-wizard.php:348
+msgid "Don't have a key? Create a Voyage AI account and get your API key"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:308
+msgid "Voyage model"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:309
+msgid "If you change this, rebuild the knowledge base."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:324
+msgid "How the chat window looks and where unanswered questions go."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:330
+msgid "Show chatbot on site"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:331
+msgid "Show or hide the chat bubble. It appears once the knowledge base is built."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:337
+msgid "Enabled"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:344 includes/class-ozami-ai-wizard.php:367
+msgid "Support emails"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:345
+msgid "Unanswered questions are sent to all of these addresses (up to 10)."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:349
+msgid "Separate multiple emails with commas."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:355
+msgid "Bot name"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:356
+msgid "Shown at the top of the chat window."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:360
+msgid "Leave empty to use your site name plus \"Assistant\"."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:366
+msgid "Welcome message"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:367
+msgid "The first message visitors see."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:376
+msgid "Suggested questions"
+msgstr ""
+
+#. translators: %d: how many suggested questions can be shown
+#: includes/admin/trait-ozami-ai-admin-settings.php:378
+msgid "Buttons under the welcome message so visitors can start with one click. Up to %d."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:382 includes/admin/trait-ozami-ai-admin-settings.php:386 includes/admin/trait-ozami-ai-admin-settings.php:501
+msgid "Remove"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:385
+msgid "Suggested question"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:390
+msgid "Add new question"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:396
+msgid "Colour & position"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:397
+msgid "Main colour and the corner where the chat bubble appears."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:400
+msgid "Colour"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:402
+msgid "Position"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:403
+msgid "Bottom right"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:404
+msgid "Bottom left"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:412
+msgid "Ozami branding"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:413
+msgid "Both are optional and off by default. Thanks for supporting the plugin!"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:419
+msgid "Show the Ozami logo in the chat header"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:424
+msgid "Show a small \"Powered by Ozami\" link at the bottom of the chat"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:43 includes/class-ozami-ai-admin.php:59 includes/class-ozami-ai-admin.php:68 includes/class-ozami-ai-admin.php:546
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:431
+msgid "Privacy notice in chat"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:432
+msgid "Shown at the top of the chat, with a link to your privacy policy page (Settings → Privacy)."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:436
+msgid "Suggested policy text is available in the Privacy Policy Guide."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:44 includes/admin/trait-ozami-ai-admin-settings.php:717
+msgid "Save Changes"
+msgstr ""
+
+#. translators: %d: how many answers can be saved
+#: includes/admin/trait-ozami-ai-admin-settings.php:448
+msgid "Write your own answers to questions visitors ask a lot. The chatbot uses these first. Up to %d answers."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:454
+msgid "Questions and answers"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:455
+msgid "See the Questions page for what visitors asked that the chatbot couldn’t answer."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:47 includes/admin/trait-ozami-ai-admin-settings.php:107
+msgid "Knowledge base"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:48 includes/admin/trait-ozami-ai-admin-settings.php:148
+msgid "AI connection"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:49 includes/admin/trait-ozami-ai-admin-settings.php:323
+msgid "Chatbot"
+msgstr ""
+
+#. translators: %s: the question a visitor asked
+#: includes/admin/trait-ozami-ai-admin-settings.php:490
+msgid "Write the answer for “%s” below, then save. The chatbot will use it from then on."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:494
+msgid "You have reached the limit of saved answers. Remove one you no longer need to add this question."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:499
+msgid "Question, e.g. Do you offer refunds?"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:499
+msgid "Question"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:50 includes/admin/trait-ozami-ai-admin-settings.php:446
+msgid "Your own answers"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:500
+msgid "Your answer"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:500
+msgid "Answer"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:505
+msgid "Add another answer"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:506
+msgid "The chatbot picks up your answers a few seconds after you save."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:51 includes/admin/trait-ozami-ai-admin-settings.php:516
+msgid "Knowledge & answers"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:517
+msgid "What the chatbot learns from, and how it answers."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:52 includes/admin/trait-ozami-ai-admin-settings.php:631
+msgid "Usage limits & alerts"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:523 includes/class-ozami-ai-wizard.php:371
+msgid "Content to learn from"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:524
+msgid "Choose what the chatbot learns from: pages, posts, products, docs or FAQs. Only published content without a password is used."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:53 includes/admin/trait-ozami-ai-admin-settings.php:706
+msgid "Remove API keys"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:537
+msgid "Extra page URLs"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:538
+msgid "One per line, for pages not covered above (for example a separate documentation site)."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:547
+msgid "Pages to leave out"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:548
+msgid "Pages to skip, such as login, cart or account. Until you choose, these are skipped automatically."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:561
+msgid "Hold Ctrl (Cmd on Mac) to select several pages."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:567
+msgid "Extra instructions"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:568
+msgid "Tell the chatbot about your business and how it should talk."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:571
+msgid "e.g. Be friendly and keep answers short. We are an online store that sells handmade furniture."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:584
+msgid "Match strictness"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:585
+msgid "How closely your content has to match a question before the chatbot answers. Anything below goes straight to the contact form, without using the AI. Needs smart search (Voyage AI, OpenAI or Gemini)."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:592
+msgid "Answer more"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:594
+msgid "Stricter"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:598
+msgid "Not used right now, because the chatbot is on keyword search. To use it, add a Voyage AI key or switch to OpenAI or Gemini, save, then click \"Build knowledge base\"."
+msgstr ""
+
+#. translators: 1: search engine name, 2: low value, 3: high value, 4: default value
+#: includes/admin/trait-ozami-ai-admin-settings.php:604
+msgid "Recommended for %1$s: %2$s – %3$s (default %4$s). Each provider scores matches differently, so each keeps its own setting."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:606
+msgid "Reset to default"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:609
+msgid "Takes effect after you click \"Build knowledge base\". Until then the chatbot uses keyword search and ignores this."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:63
+msgid "Your chatbot is hidden on your website."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:632
+msgid "Stops bots from running up your AI bill or flooding your inbox. Once a limit is hit, visitors see the contact form (chat) or are asked to try again tomorrow (support requests). Limits reset daily."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:638
+msgid "Chat messages per day"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:639
+msgid "Maximum AI answers per day for the whole site. 0 = no limit."
+msgstr ""
+
+#. translators: %s: number of messages used today
+#: includes/admin/trait-ozami-ai-admin-settings.php:644
+msgid "Used today: %s"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:649
+msgid "Support requests per day"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:650
+msgid "Maximum contact-form requests per day for the whole site. 0 = no limit."
+msgstr ""
+
+#. translators: %s: number of requests received today
+#: includes/admin/trait-ozami-ai-admin-settings.php:655
+msgid "Received today: %s"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:66
+msgid "No AI provider is connected in WordPress. Connect one under Settings → Connectors, or add a key in this plugin under AI connection."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:660
+msgid "Question log"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:661
+msgid "Keep a list of what visitors ask for 90 days. It feeds the Questions page and the weekly summary. Turn it off if you’d rather not store questions."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:667
+msgid "Keep a list of visitor questions"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:673
+msgid "Weekly summary"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:674
+msgid "A weekly email: how many questions came in, how many were answered, and what the chatbot missed."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:68
+msgid "There is no API key saved for the selected AI provider. Add a key under AI connection and save, and the chat bubble will come back."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:680
+msgid "Email me a weekly summary"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:686
+msgid "Email alerts"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:687
+msgid "Sent to your support emails when the chatbot stops answering (out of credit, bad API key) or a daily limit is hit. One email a day per problem at most."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:693
+msgid "Email me when the chatbot needs attention"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:695
+msgid "Limits reset at midnight in your site's time zone (Settings → General)."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:707
+msgid "Deletes the keys saved in this plugin when you save. Keys in WordPress Connectors are not touched, so the chatbot keeps answering."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:707
+msgid "Deletes the saved Claude and Voyage AI keys when you save. The chatbot stops answering until you add a key again."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:710
+msgid "Delete saved API keys"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:78
+msgid "To get started, connect an AI provider under Settings → Connectors, then click \"Build knowledge base\". Or add a key in this plugin under AI connection."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:80
+msgid "To get started: pick your AI provider below, add its API key, save, then click \"Build knowledge base\"."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:83
+msgid "Or use the setup wizard"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:87
+msgid "chat messages"
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:87
+msgid "support requests"
+msgstr ""
+
+#. translators: %s: "chat messages" or "support requests"
+#: includes/admin/trait-ozami-ai-admin-settings.php:91
+msgid "Today's limit for %s was reached. If that’s normal traffic, raise the limit under \"Usage limits\". If not, someone may be hammering your chatbot, and the limit is doing its job."
+msgstr ""
+
+#: includes/admin/trait-ozami-ai-admin-settings.php:97
+msgid "Your AI provider or search setup changed. Click \"Build knowledge base\" to rebuild the search. Until then, keyword search is used."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:129
+msgid "Checking that visitors' browsers can reach the chat..."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:130
+msgid "Visitors' browsers can reach the chat on your website"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:131
+msgid "Visitors' browsers cannot reach the chat. A security plugin, firewall or theme may be blocking the REST API (/wp-json/). Ask your host or developer to allow requests to /wp-json/ozami-ai/v1/."
+msgstr ""
+
+#. translators: 1: steps done, 2: total steps
+#: includes/class-ozami-ai-admin.php:133 includes/class-ozami-ai-admin.php:751
+msgid "%1$d of %2$d steps done. Finish them and you’re set."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:134
+msgid "Next step: click here to start learning your pages"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:135
+msgid "API key saved. Click here to refresh what the chatbot has learned"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:136
+msgid "Collecting pages..."
+msgstr ""
+
+#. translators: 1: pages done, 2: total pages
+#: includes/class-ozami-ai-admin.php:138
+msgid "Reading pages... %1$d / %2$d"
+msgstr ""
+
+#. translators: %d: number of pages
+#: includes/class-ozami-ai-admin.php:140
+msgid "Done! %d pages learned."
+msgstr ""
+
+#. translators: %d: number of errors
+#: includes/class-ozami-ai-admin.php:142
+msgid "%d errors (see log)."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:143
+msgid "A batch failed (server timeout?)."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:144
+msgid "Testing... this can take up to a minute."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:145
+msgid "Answer the visitor would see:"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:146
+msgid "All good. If the chatbot still doesn’t reply on your site, clear your browser and caching plugin and try again."
+msgstr ""
+
+#. translators: %s: seconds
+#: includes/class-ozami-ai-admin.php:148
+msgid "%s s"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:149
+msgid "Your server didn’t finish the test. It may be blocking outgoing connections, or PHP stopped the request (max_execution_time). Ask your host or check the PHP error log."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:150
+msgid "Email failed:"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:151
+msgid "Sending the test email…"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:152
+msgid "The request did not finish. Please try again."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:153
+msgid "Delete this support request? This cannot be undone."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:154 includes/class-ozami-ai-admin.php:462 includes/class-ozami-ai-wizard.php:310 includes/class-ozami-ai-wizard.php:342
+msgid "Show key"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:155
+msgid "Hide key"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:156
+msgid "Key copied to clipboard."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:157
+msgid "Could not copy. Select the key and press Ctrl+C."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:158
+msgid "Could not load the saved key."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:159
+msgid "Delete the selected support requests? This cannot be undone."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:160
+msgid "Very lenient: answers almost everything, may go off-topic"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:161
+msgid "Lenient: answers more often"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:162
+msgid "Balanced (recommended)"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:163
+msgid "Strict: sends more questions to support"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:164
+msgid "Very strict: only very close matches are answered"
+msgstr ""
+
+#. translators: %s: list of invalid entries
+#: includes/class-ozami-ai-admin.php:223
+msgid "These support emails were not valid and were skipped: %s"
+msgstr ""
+
+#. translators: %s: list of email addresses
+#: includes/class-ozami-ai-admin.php:240
+msgid "These support emails use a domain that doesn’t seem to exist, so mail may bounce: %s. Check for typos."
+msgstr ""
+
+#. translators: %s: AI provider name, e.g. ChatGPT
+#: includes/class-ozami-ai-admin.php:309
+msgid "%s API key removed."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:317
+msgid "Voyage AI key removed. The chatbot now uses keyword search. Click \"Build knowledge base\" to finish switching."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:379
+msgid "Ozami AI Chatbot:"
+msgstr ""
+
+#. translators: %s: time, e.g. "5 mins"
+#: includes/class-ozami-ai-admin.php:383
+msgid "Last seen %s ago."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:385
+msgid "This message disappears automatically once the chatbot works again."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:391
+msgid "Open %s dashboard"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:393
+msgid "Chatbot settings"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:394 includes/class-ozami-ai-wizard.php:98
+msgid "Dismiss"
+msgstr ""
+
+#. translators: %s: last 4 characters of the saved API key
+#: includes/class-ozami-ai-admin.php:454 includes/class-ozami-ai-wizard.php:309 includes/class-ozami-ai-wizard.php:341
+msgid "Saved key ending in ...%s, paste a new key to replace it"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:461 includes/class-ozami-ai-wizard.php:310 includes/class-ozami-ai-wizard.php:342
+msgid "Copy key"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:467
+msgid "Remove key"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:468
+msgid "Remove the Voyage AI key? The chatbot will switch to keyword search."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:468
+msgid "Remove this API key?"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:488
+msgid "Unknown key."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:492
+msgid "No key is saved."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:511
+msgid "Custom model ID..."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:517
+msgid "Exact model ID"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:550 includes/class-ozami-ai-wizard.php:260
+msgid "Setup Wizard"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:568 includes/class-ozami-ai-admin.php:614
+msgid "Ozami Technologies"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:572 includes/class-ozami-ai-admin.php:598 includes/class-ozami-ai-admin.php:607
+msgid "Ozami AI Chatbot menu"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:582
+msgid "Open menu"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:589
+msgid "Jump to section"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:605
+msgid "Close menu"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:632
+msgid "Pages learned"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:636
+msgid "Sections"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:640
+msgid "Last full build"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:641
+msgid "Not built yet"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:644
+msgid "Search mode"
+msgstr ""
+
+#. translators: %s: search engine name, e.g. Voyage AI, OpenAI or Gemini
+#: includes/class-ozami-ai-admin.php:646
+msgid "Smart search (%s)"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:648
+msgid "Keyword search"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:653
+msgid "Optional: with Claude or WordPress AI, add a Voyage AI key in \"AI connection\" below for better search. It's a separate service with its own pricing."
+msgstr ""
+
+#. translators: %s: search engine name
+#: includes/class-ozami-ai-admin.php:655
+msgid "Smart search with %s is ready to use: click \"Build knowledge base\" to turn it on."
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:67 includes/class-ozami-ai-admin.php:565 includes/class-ozami-ai-admin.php:602
+msgid "Ozami AI Chatbot"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:71 includes/class-ozami-ai-admin.php:548 includes/class-ozami-ai-insights.php:531 includes/class-ozami-ai-insights.php:557
+msgid "Questions"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:736
+msgid "Connect an AI provider in WordPress"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:736
+msgid "Save your AI provider key"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:737
+msgid "Build the knowledge base"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:738
+msgid "Send a test email to check support requests reach you"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:739
+msgid "Run \"Test chatbot\" to check it works on your website"
+msgstr ""
+
+#: includes/class-ozami-ai-admin.php:749
+msgid "Get started"
+msgstr ""
+
+#: includes/class-ozami-ai-api.php:332
+msgid "Nothing to send."
+msgstr ""
+
+#: includes/class-ozami-ai-api.php:340 includes/class-ozami-ai-wizard.php:164
+msgid "The WordPress AI Client needs WordPress 7.0 or newer."
+msgstr ""
+
+#: includes/class-ozami-ai-api.php:638 includes/class-ozami-ai-wizard.php:173
+msgid "Unknown provider."
+msgstr ""
+
+#: includes/class-ozami-ai-api.php:655
+msgid "Couldn’t connect. Check your internet connection, or ask your host whether outgoing connections are blocked."
+msgstr ""
+
+#: includes/class-ozami-ai-api.php:662
+msgid "This API key was rejected. Copy it again and make sure none of it is missing."
+msgstr ""
+
+#: includes/class-ozami-ai-api.php:665
+msgid "The key works, but the account is out of credit or at a limit. Check billing in your dashboard."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-ozami-ai-api.php:668
+msgid "Unexpected response (code %d). Please try again."
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:105
+msgid "This website uses an AI chatbot. When you send a message, the text of your message (and recent messages in the same chat) is sent to the AI service chosen by the site owner (Anthropic Claude, OpenAI ChatGPT or Google Gemini) to find the relevant website content and generate a reply, and, with Claude, optionally to Voyage AI to search our website content. Messages are not used to identify you."
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:106
+msgid "So the conversation is not lost when you refresh the page or move to another page, the chat is kept in your browser's session storage. It is removed when you close the browser tab or choose New chat, and it is not sent anywhere except as described here."
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:107
+msgid "The text of questions asked in the chat is kept on this website for up to 90 days, without your name, email address or IP address, so the site owner can see what visitors ask and improve the answers. If you rate an answer with thumbs up or down, that rating is stored with the question. The site owner can turn this off or delete the list at any time."
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:108
+msgid "If the chatbot cannot answer and you fill in the contact form, we store your name, email address, optional phone number, your request, the chat transcript and the page address on this website, and email them to our support team so we can reply to you."
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:109
+msgid "Anthropic privacy policy:"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:110
+msgid "OpenAI privacy policy:"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:111
+msgid "Google privacy policy:"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:112
+msgid "Voyage AI privacy policy:"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:58
+msgid "Open chat"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:59
+msgid "Close"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:60
+msgid "Type your question..."
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:61
+msgid "Send"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:62
+msgid "Helpful"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:63
+msgid "Not helpful"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:64
+msgid "Thanks for your feedback"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:65
+msgid "Typing..."
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:66
+msgid "New chat"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:67
+msgid "End this chat and start over?"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:69
+msgid "No"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:70
+msgid "Talk to our team"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:71
+msgid "I'd like to talk to your team."
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:72
+msgid "Our assistant isn’t available right now. Leave your details and we’ll email you."
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:73
+msgid "I couldn’t find an answer to that on our website. Leave your details and we’ll email you."
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:74
+msgid "Sorry, I'm having trouble connecting. Please try again."
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:75
+msgid "Sorry, something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:76
+msgid "Contact our team"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:77
+msgid "Your name *"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:78
+msgid "Your email *"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:79
+msgid "Phone (optional)"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:80
+msgid "Your requirement *"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:81
+msgid "Send to support"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:82
+msgid "Sending..."
+msgstr ""
+
+#. translators: 1: visitor name, 2: visitor email
+#: includes/class-ozami-ai-frontend.php:84
+msgid "Thanks, %1$s! We’ve got your message and will reply to %2$s soon."
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:85
+msgid "Could not send. Please try again."
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:86
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/class-ozami-ai-frontend.php:87
+msgid "Powered by Ozami"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:234
+msgid "Search questions"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:333
+msgid "Search"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:335
+msgid "Clear"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:358
+msgid "Previous"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:359
+msgid "Next"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:366
+msgid "Show"
+msgstr ""
+
+#. translators: 1: first row number, 2: last row number, 3: total rows
+#: includes/class-ozami-ai-insights.php:377
+msgid "Showing %1$s–%2$s of %3$s"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:380
+msgid "Pages"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:490
+msgid "Your chatbot this week"
+msgstr ""
+
+#. translators: 1: questions, 2: percent answered, 3: contact requests
+#: includes/class-ozami-ai-insights.php:493
+msgid "%1$d questions asked, %2$d%% answered by the chatbot, %3$d contact requests."
+msgstr ""
+
+#. translators: 1: thumbs up, 2: thumbs down
+#: includes/class-ozami-ai-insights.php:500
+msgid "Visitor ratings: %1$d helpful, %2$d not helpful."
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:503
+msgid "Questions it could not answer"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:504
+msgid "Add a page on these topics, or write your own answer in Settings."
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:506
+msgid "See all questions"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-ozami-ai-insights.php:508
+msgid "[%s] Your chatbot this week"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:528
+msgid "Clear all"
+msgstr ""
+
+#. translators: %d: number of records deleted
+#: includes/class-ozami-ai-insights.php:541
+msgid "%d record deleted."
+msgid_plural "%d records deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-ozami-ai-insights.php:545
+msgid "All questions deleted."
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:548
+msgid "The question log is off in Settings, so nothing new is recorded."
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:552
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:553
+msgid "What visitors ask and where the chatbot needs help. Questions are kept for 90 days."
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:558
+msgid "Answered"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:559
+msgid "Not answered"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:560
+msgid "Rated helpful"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:571
+msgid "Questions the chatbot could not answer"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:572
+msgid "These visitors were sent to the contact form. Add a page about the topic, or write your own answer in Settings."
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:582
+msgid "Most asked questions"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:585
+msgid "Answers rated not helpful"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:585
+msgid "Visitors clicked thumbs down after these questions."
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:613
+msgid "Tick at least one question first."
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:613
+msgid "Delete this question? Every time it was asked is removed, so your totals change. This cannot be undone."
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:613
+msgid "Delete the selected questions? Every time they were asked is removed, so your totals change. This cannot be undone."
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:617
+msgid "Select all"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:619
+msgid "Delete selected"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:644
+msgid "Write an answer"
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:683
+msgid "Nothing matches that search."
+msgstr ""
+
+#: includes/class-ozami-ai-insights.php:683
+msgid "Nothing yet."
+msgstr ""
+
+#: includes/class-ozami-ai-leads-table.php:110
+msgid "All"
+msgstr ""
+
+#: includes/class-ozami-ai-leads-table.php:112
+msgid "Email failed"
+msgstr ""
+
+#: includes/class-ozami-ai-leads-table.php:167
+msgid "No support requests found."
+msgstr ""
+
+#: includes/class-ozami-ai-leads-table.php:197
+msgid "View"
+msgstr ""
+
+#: includes/class-ozami-ai-leads-table.php:198
+msgid "Reply"
+msgstr ""
+
+#: includes/class-ozami-ai-leads-table.php:59 includes/class-ozami-ai-leads-table.php:111
+msgid "Emailed"
+msgstr ""
+
+#: includes/class-ozami-ai-rest.php:231
+msgid "The chatbot is not set up yet."
+msgstr ""
+
+#: includes/class-ozami-ai-rest.php:235
+msgid "Please type a message."
+msgstr ""
+
+#: includes/class-ozami-ai-rest.php:238
+msgid "Too many messages, please wait a minute."
+msgstr ""
+
+#: includes/class-ozami-ai-rest.php:242
+msgid "The daily message limit has been reached. Please try again tomorrow or contact us."
+msgstr ""
+
+#: includes/class-ozami-ai-rest.php:338 includes/class-ozami-ai-rest.php:383
+msgid "Too many requests, please try later."
+msgstr ""
+
+#: includes/class-ozami-ai-rest.php:379
+msgid "Please enter your name, a valid email and your requirement."
+msgstr ""
+
+#: includes/class-ozami-ai-rest.php:386
+msgid "We’re getting a lot of requests right now. Please try again tomorrow or contact us another way."
+msgstr ""
+
+#: includes/class-ozami-ai-rest.php:425
+msgid "New request from the website chatbot"
+msgstr ""
+
+#: includes/class-ozami-ai-rest.php:426
+msgid "The chatbot could not answer this visitor, so they left their details."
+msgstr ""
+
+#: includes/class-ozami-ai-rest.php:433
+msgid "Reply to this email to answer the visitor directly."
+msgstr ""
+
+#. translators: %s: visitor name
+#: includes/class-ozami-ai-rest.php:444
+msgid "AI Chatbot request from %s"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:115
+msgid "Checking..."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:116
+msgid "Saving..."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:117 includes/class-ozami-ai-wizard.php:181
+msgid "Please paste your API key first."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:118
+msgid "Could not reach your website. Please try again."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:119
+msgid "Your chatbot has learned your website."
+msgstr ""
+
+#. translators: %d: number of pages
+#: includes/class-ozami-ai-wizard.php:121
+msgid "%d pages learned."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:167
+msgid "No AI provider is connected in WordPress yet. Connect one under Settings → Connectors, then try again."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:170 includes/class-ozami-ai-wizard.php:193
+msgid "Connected!"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:208
+msgid "Please enter at least one valid support email."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:212
+msgid "Please choose at least one type of content to learn from."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:249
+msgid "You pay Anthropic for what you use, with no monthly fee. With the recommended model, 1,000 visitor questions cost roughly $0.30. You can set a spending limit in your Anthropic account."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:250
+msgid "You pay OpenAI for what you use, with no monthly fee. With the recommended model, 1,000 visitor questions cost roughly $0.30, and smart search is included. You can set a spending limit in your OpenAI account."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:251
+msgid "You pay Google for what you use, with no monthly fee. With the recommended model, 1,000 visitor questions cost roughly $1, and smart search is included. You can set a spending limit in your Google account."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:254
+msgid "Don't have a key? Create a free Anthropic account, add a little credit, and create an API key"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:255
+msgid "Don't have a key? Create an OpenAI account, add a little credit, and create an API key"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:260
+msgid "About 2 minutes · you can change everything later"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:263 includes/class-ozami-ai-wizard.php:270
+msgid "Connect your AI"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:264
+msgid "Smarter search"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:265 includes/class-ozami-ai-wizard.php:365
+msgid "Your website"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:266
+msgid "Go live"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:271
+msgid "Pick the AI that writes the answers. Use whichever one you already have an account with."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:275
+msgid "A key saved in this plugin"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:279
+msgid "How it works"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:280
+msgid "WordPress stores the AI provider and key for all your plugins. Connect one (Anthropic, for example) under Settings → Connectors, then come back here."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:282
+msgid "Open Settings → Connectors"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:285
+msgid "Use WordPress AI & continue"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:302
+msgid "What does it cost?"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:307
+msgid "%s API key"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:319 includes/class-ozami-ai-wizard.php:351
+msgid "Check key & continue"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:321 includes/class-ozami-ai-wizard.php:352
+msgid "Keep saved key"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:331
+msgid "Smarter search with Voyage AI"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:332
+msgid "Voyage AI is used with Claude and WordPress AI. ChatGPT and Gemini already include smart search. It helps the chatbot find the right page even when visitors use different words. For example, \"how do I get my money back?\" finds your refund policy."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:334
+msgid "Billed by Voyage AI:"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:335
+msgid "Voyage AI is a separate service. You will probably need to add a payment method there, or it limits you to a few requests a minute. A typical site uses very little. You can skip this step."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:337
+msgid "Without Voyage AI the chatbot still works, using keyword search. You can add a key later."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:352
+msgid "Skip for now, use keyword search"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:356
+msgid "Smart search is included"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:356
+msgid "Nothing to set up"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:357
+msgid "Your OpenAI key also powers smart search, so the chatbot finds the right page by meaning, even in another language. No extra key needed."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:357
+msgid "Your Gemini key also powers smart search, so the chatbot finds the right page by meaning, even in another language. No extra key needed."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:359
+msgid "Continue"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:369
+msgid "Requests the chatbot can't answer are sent here. Separate several emails with commas."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:382
+msgid "Save & learn my website"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:384
+msgid "Skip, already learned"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:390
+msgid "Your chatbot is ready!"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:392
+msgid "Show the chatbot on my website now"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:394
+msgid "Finish & open my website"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:396
+msgid "Tip: open your site in a private window, click the chat bubble and ask something your pages answer."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:399
+msgid "Skip the wizard and show all settings"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:81
+msgid "Ozami AI Chatbot is hidden on your website."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:82
+msgid "No AI key is connected anymore."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:84
+msgid "Fix it"
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:93
+msgid "Ozami AI Chatbot is almost ready."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:94
+msgid "Connect an AI provider and let the chatbot learn your site."
+msgstr ""
+
+#: includes/class-ozami-ai-wizard.php:96
+msgid "Start setup (2 minutes)"
+msgstr ""
+
+#. translators: %s: AI service name
+#: includes/helpers-alerts.php:160
+msgid "Your %s API key was rejected. It may be wrong, deleted or expired. The chatbot can’t answer until you add a working key, so visitors are seeing the contact form."
+msgstr ""
+
+#. translators: %s: AI service name
+#: includes/helpers-alerts.php:163
+msgid "Your %s account is out of credit or at its spending limit. The chatbot can’t answer until you add credit or raise the limit, so visitors are seeing the contact form."
+msgstr ""
+
+#. translators: %s: AI service name
+#: includes/helpers-alerts.php:166
+msgid "%1$s only allows a few requests a minute until you add a payment method, so the knowledge base can't be built. Add one in your %1$s account (free tokens still apply), or remove the key to use keyword search."
+msgstr ""
+
+#. translators: %s: AI service name
+#: includes/helpers-alerts.php:169
+msgid "The %s model you picked isn’t available to your account. Choose another one in Settings. Visitors are seeing the contact form meanwhile."
+msgstr ""
+
+#. translators: %s: AI service name
+#: includes/helpers-alerts.php:172
+msgid "%s is limiting how many requests your account can make per minute, so some visitors saw the contact form. This usually clears within a minute. If it keeps happening, check your rate limits."
+msgstr ""
+
+#. translators: %s: AI service name
+#: includes/helpers-alerts.php:175
+msgid "%s is having problems. Visitors will see the contact form until it recovers."
+msgstr ""
+
+#. translators: %s: AI service name
+#: includes/helpers-alerts.php:178
+msgid "Your site couldn’t connect to %s. If this keeps happening, ask your host whether outgoing connections are blocked."
+msgstr ""
+
+#. translators: 1: AI service name, 2: HTTP status code
+#: includes/helpers-alerts.php:181
+msgid "%1$s returned an unexpected error (code %2$d). Visitors are seeing the contact form."
+msgstr ""
+
+#. translators: %s: site name
+#: includes/helpers-alerts.php:206
+msgid "[%s] Chatbot daily message limit reached"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/helpers-alerts.php:208
+msgid "[%s] Chatbot daily support request limit reached"
+msgstr ""
+
+#: includes/helpers-alerts.php:209
+msgid "Your chatbot hit today’s usage limit. It will start answering again tomorrow."
+msgstr ""
+
+#: includes/helpers-alerts.php:210
+msgid "If that’s normal traffic, raise the limit under \"Usage limits & alerts\". If not, someone may be hammering your chatbot, and the limit is protecting your AI bill and inbox."
+msgstr ""
+
+#. translators: 1: site name, 2: AI service name
+#: includes/helpers-alerts.php:219
+msgid "[%1$s] Your AI chatbot stopped answering (%2$s)"
+msgstr ""
+
+#. translators: %s: URL
+#: includes/helpers-alerts.php:222
+msgid "Fix it in your provider dashboard: %s"
+msgstr ""
+
+#. translators: %s: URL
+#: includes/helpers-alerts.php:224
+msgid "Chatbot settings: %s"
+msgstr ""
+
+#: includes/helpers-alerts.php:225
+msgid "You’ll get one email a day about this at most. The alert clears itself once the chatbot works again."
+msgstr ""
+
+#: includes/helpers-providers.php:20
+msgid "Claude Haiku 5.5: fastest, lowest cost (recommended)"
+msgstr ""
+
+#: includes/helpers-providers.php:21
+msgid "Claude Sonnet 5.5: smarter, balanced cost"
+msgstr ""
+
+#: includes/helpers-providers.php:22
+msgid "Claude Opus 5.5: most capable, higher cost"
+msgstr ""
+
+#: includes/helpers-providers.php:23
+msgid "Claude Fable 5.2: premium, highest cost"
+msgstr ""
+
+#: includes/helpers-providers.php:24
+msgid "Claude Sonnet 5 (legacy)"
+msgstr ""
+
+#: includes/helpers-providers.php:25
+msgid "Claude Opus 5 (legacy)"
+msgstr ""
+
+#: includes/helpers-providers.php:26
+msgid "Claude Haiku 4.5 (legacy)"
+msgstr ""
+
+#: includes/helpers-providers.php:44
+msgid "GPT-6 Luna: fastest, lowest cost (recommended)"
+msgstr ""
+
+#: includes/helpers-providers.php:45
+msgid "GPT-6.1 Terra: smarter, low cost"
+msgstr ""
+
+#: includes/helpers-providers.php:46
+msgid "GPT-6.1 Sol: balanced intelligence and cost"
+msgstr ""
+
+#: includes/helpers-providers.php:47
+msgid "GPT-6 Astra: most capable, highest cost"
+msgstr ""
+
+#: includes/helpers-providers.php:64
+msgid "Gemini 3.5 Flash-Lite: fastest, lowest cost (recommended)"
+msgstr ""
+
+#: includes/helpers-providers.php:65
+msgid "Gemini 3.8 Flash: smarter, balanced cost"
+msgstr ""
+
+#: includes/helpers-providers.php:66
+msgid "Gemini 3.6 Flash (previous generation)"
+msgstr ""
+
+#: includes/helpers-providers.php:67
+msgid "Gemini 4 Argon: most capable, higher cost"
+msgstr ""
+
+#: includes/helpers-providers.php:84
+msgid "voyage-4, balanced quality and cost (recommended)"
+msgstr ""
+
+#: includes/helpers-providers.php:85
+msgid "voyage-4-large, best quality"
+msgstr ""
+
+#: includes/helpers-providers.php:86
+msgid "voyage-4-lite, lowest latency and cost"
+msgstr ""
+
+#: includes/helpers-providers.php:87
+msgid "voyage-3-large (previous generation)"
+msgstr ""
+
+#: includes/helpers-providers.php:88
+msgid "voyage-3.5 (previous generation)"
+msgstr ""
+
+#: includes/helpers-providers.php:89
+msgid "voyage-3.5-lite (previous generation)"
+msgstr ""
+
+#: includes/helpers-providers.php:90
+msgid "voyage-finance-2, for finance websites"
+msgstr ""
+
+#: includes/helpers-providers.php:91
+msgid "voyage-law-2, for legal websites"
+msgstr ""
+
+#: includes/helpers.php:33
+msgid "Hi! How can I help you today?"
+msgstr ""
+
+#: includes/helpers.php:41
+msgid "This chat uses AI. Your messages are processed by third-party AI services."
+msgstr ""
+
+#: includes/helpers.php:462
+msgid "Automatic (WordPress chooses)"
+msgstr ""
+
+#. translators: %s: provider name
+#: includes/helpers.php:483
+msgid "%s (not connected)"
+msgstr ""
+
+#. translators: 1: AI product, for example Claude. 2: its company, for example Anthropic
+#: includes/helpers.php:67
+msgid "This chat uses AI (%1$s by %2$s). Your messages are processed by third-party AI services."
+msgstr ""
